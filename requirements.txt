@@ -1,0 +1,6 @@
+openai
+ragas
+python-dotenv
+pypdf
+rapidfuzz
+fontTools
