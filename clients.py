@@ -2,7 +2,7 @@ from openai import OpenAI, AsyncOpenAI
 from ragas.llms import llm_factory
 from ragas.embeddings.base import embedding_factory
 
-from config import api_key, base_url, model, embeddings, model_l
+from config import api_key, base_url, model, embeddings, model_l, rag_api_key, rag_base_url
 
 client = OpenAI(
     api_key=api_key,
